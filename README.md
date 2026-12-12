@@ -4,8 +4,7 @@
 ![rank](https://make.fun/badge/best-maze-game-20261212-1200/Siriusbounty/bee-pollen-maze-20261212/rank.svg)
 ![reward](https://make.fun/badge/best-maze-game-20261212-1200/Siriusbounty/bee-pollen-maze-20261212/reward.svg)
 
-Entry for the make.fun bounty **Make the best maze game**:
-https://make.fun/bounty/best-maze-game-20261212-1200
+Entry for the make.fun bounty [Make the best maze game](https://make.fun/bounty/best-maze-game-20261212-1200) on [make.fun](https://make.fun).
 
 A bright, sunny hedge-garden maze. You are the bee: fly the flower-lined
 hedge maze, gather golden pollen stars, light checkpoint flowers to fill
