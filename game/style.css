@@ -1,0 +1,29 @@
+/* Bee Pollen Maze: bright sunny garden frame around the canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(180deg, #bfe8ff 0%, #e8f9d8 55%, #fff3c4 100%);
+  font-family: "Trebuchet MS", "Segoe UI", Arial, sans-serif;
+}
+#garden-stage { width: min(1280px, 100vw); padding: 6px; }
+#bee-pollen-maze-canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 5px solid #2e6b1e;
+  border-radius: 18px;
+  box-shadow: 0 14px 40px rgba(46, 107, 30, 0.35);
+  background: #fdf6d8;
+  cursor: pointer;
+}
+#controls-hint {
+  margin: 6px 0 0;
+  text-align: center;
+  font-size: 17px;
+  font-weight: 700;
+  color: #274d16;
+}
